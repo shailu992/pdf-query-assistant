@@ -2,7 +2,6 @@
 
 **Secure, private, and fully-grounded enterprise intelligence platform for documents.**
 ---
----
 
 ## 🚀 Live Demo
 
